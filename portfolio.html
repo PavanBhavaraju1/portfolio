@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavana Bhavaraju | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23433f39%22/><text x=%2250%25%22 y=%2255%25%22 font-size=%2250%22 fill=%22white%22 text-anchor=%22middle%22 font-family=%22Segoe UI, sans-serif%22 dy=%22.3em%22>PB</text></svg>">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --primary: #433f39;
+      --accent: #8e735b;
+      --text: #2e2a26;
+      --link-hover: #bca086;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-style: italic;
+      color: var(--accent);
+    }
+    nav {
+      background-color: var(--accent);
+      padding: 0.5rem 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: var(--link-hover);
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .section-title {
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+    .project {
+      margin-bottom: 1.5rem;
+    }
+    .project-title {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    .project-links a {
+      text-decoration: none;
+      margin-right: 1rem;
+      color: var(--primary);
+    }
+    .project-links a:hover {
+      color: var(--link-hover);
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .skill {
+      background-color: var(--accent);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 4px;
+    }
+    .carousel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .carousel-content {
+      flex-grow: 1;
+      text-align: center;
+    }
+    .carousel i {
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--accent);
+    }
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+    }
+    .social-icons {
+      margin-top: 1rem;
+    }
+    .social-icons a {
+      color: white;
+      margin: 0 1rem;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    .social-icons a:hover {
+      color: var(--link-hover);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pavana Bhavaraju</h1>
+    <p style="color:white">Web Developer | Designer |  Data Visualizer | Python Programmer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I'm a graduate Computer Science student at Northern Illinois University, with 5+ years of hands-on Python programming experience. I specialize in building interactive web apps, design UIs and data visualizations using Django, Frontend languages, D3.js, and JavaScript frameworks.
+      <br><br>
+      Previously, I worked as a Frontend Developer at Kautilya Education and currently serve as a Graduate Teaching Assistant at NIU where I develop solutions for coding assignments and mentor over 100 students in Python concepts and data structures. I’m currently working on django project 
+      while learning at the same time.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Recent Projects</h2>
+
+    <div class="project">
+      <p class="project-title">Interactive Cricket Heatmap</p>
+      <p>Designed a full-scale dashboard visualizing cricket player performance across Test, ODI, and T20, and across 
+        countries using Polars, Pandas, and D3.js. Derived consistency, specialization, and performance comparisons with dynamic filters and visual encodings (heatmaps, radar, scatter, bar charts). </p>
+
+      <p class="project-links">
+        <a href="https://observablehq.com/d/3719e148dc953423" target="_blank">↗ Web</a>
+        <a href="https://github.com/PavanBhavaraju1/Visualisation-of-Player-Performance-Across-Cricket-Formats" target="_blank">↗ GitHub</a>
+      </p>
+    </div>
+
+    <div class="project">
+      <p class="project-title">AutoPay Tracker</p>
+      <p>
+        Building a Django full-stack app to track auto-payment subscriptions. Detects card additions/removals and lets users log source platforms, card details, and renewal amounts. Includes dashboards, filters, forms, and admin controls with multi-user security.
+      </p>
+    </div>
+
+    <div class="project">
+      <p class="project-title">Face Mask Detection</p>
+      <p>
+        Developed a real-time face mask detector using Python, OpenCV, and deep learning (CNN) achieving 98% accuracy. Deployed as a web demo. Published in the Journal of Engineering and Computer Architecture (2022).
+      </p>
+      <p class="project-links">
+        <a href="https://livefacemaskdetector.netlify.app/" target="_blank">↗ Web</a>
+        <a href="https://github.com/PavanBhavaraju1/Face-Mask-Detection-web-app" target="_blank">↗ GitHub</a>
+      </p>
+    </div>
+
+
+    <div class="project">
+      <p class="project-title">Keeper Notes App</p>
+      <p>
+        React-based note-taking app inspired by Google Keep. Uses local storage and dynamic component rendering for seamless task management.
+      </p>
+      <p class="project-links">
+        <a href="https://nhetb9.csb.app/" target="_blank">↗ Web</a>
+        <a href="https://github.com/PavanBhavaraju1/keeperapp_react.js" target="_blank">↗ GitHub</a>
+      </p>
+    </div>
+
+    <div class="project">
+      <p class="project-title">Art Gallery Web App</p>
+      <p>
+        Designed a stylish, responsive gallery app to display my arts.
+      </p>
+      <p class="project-links">
+        <a href="https://artsbypavanbhavaraju.netlify.app/" target="_blank">↗ Web</a>
+        <a href="https://github.com/PavanBhavaraju1/Artpage-webapp" target="_blank">↗ GitHub</a>
+      </p>
+    </div>
+
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+  <div class="skills">
+    <!-- Programming Languages -->
+    <div class="skill">Python</div>
+    <div class="skill">C</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+
+    <!-- Frameworks & Libraries -->
+    <div class="skill">Django</div>
+    <div class="skill">Bootstrap</div>
+    <div class="skill">jQuery</div>
+    <div class="skill">EJS</div>
+    <div class="skill">NumPy</div>
+    <div class="skill">Pandas</div>
+    <div class="skill">Polars</div>
+    <div class="skill">Matplotlib</div>
+    <div class="skill">Seaborn</div>
+    <div class="skill">TensorFlow</div>
+    <div class="skill">Keras</div>
+
+    <!-- Databases -->
+    <div class="skill">SQL</div>
+
+    <!-- Tools & Platforms -->
+    <div class="skill">Heroku</div>
+    <div class="skill">WordPress</div>
+    <div class="skill">Netlify</div>
+    <div class="skill">Git</div>
+    <div class="skill">VS Code</div>
+    <div class="skill">Jupyter Notebook</div>
+    <div class="skill">PythonAnywhere</div>
+
+    <!-- Core Concepts -->
+    <div class="skill">Data Structures & Algorithms</div>
+  </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2025 Pavana Bhavaraju</p>
+    <div class="social-icons">
+      <a href="mailto:pavanbhavaraju1@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/pavana-bhavaraju" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/PavanBhavaraju1" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+    <br>
+    <p>Local Time: <span id="local-time"></span></p>
+  </footer>
+
+  <script>
+    function updateTime() {
+      const time = new Date().toLocaleTimeString();
+      document.getElementById('local-time').textContent = time;
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+  </script>
+</body>
+</html>
